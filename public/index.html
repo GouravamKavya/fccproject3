@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>URL Shortener Microservice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>body{font-family:system-ui;margin:2rem;line-height:1.5}</style>
+  </head>
+  <body>
+    <h1>URL Shortener Microservice</h1>
+    <form method="post" action="/api/shorturl">
+      <label for="url">Enter URL (include http:// or https://):</label><br/>
+      <input id="url" name="url" type="text" size="60" placeholder="https://www.example.com" required />
+      <button type="submit">Shorten</button>
+    </form>
+    <p>API:</p>
+    <ul>
+      <li>POST <code>/api/shorturl</code> (form field name: <code>url</code>)</li>
+      <li>GET <code>/api/shorturl/:short</code> → redirect</li>
+    </ul>
+  </body>
+</html>
